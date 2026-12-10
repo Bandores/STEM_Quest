@@ -1,0 +1,4 @@
+prediction_error_pct,controlled_change_ratio,success_rate,hint_rate,expected
+95,0.15,0.1,0.8,concepts
+22,0.1,0.35,0.4,planning
+8,0.9,0.85,0.1,independent
